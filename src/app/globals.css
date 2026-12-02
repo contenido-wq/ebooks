@@ -20,6 +20,10 @@
   /* Dorado para títulos grandes sobre crema (contraste 3:1, suficiente para texto grande) */
   --color-oro-medio: #a67c2d;
 
+  /* Verde lima neón: la versión digital en la sección de compra */
+  --color-lima: #6fd62a;
+  --color-lima-claro: #a6f04f;
+
   /* Se conservan por compatibilidad con componentes anteriores */
   --color-cancha: #1f5a3d;
   --color-cancha-oscuro: #163f2b;

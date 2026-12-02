@@ -11,11 +11,17 @@ import { PurchasePanel } from "./purchase-panel"
 import { StickyBuyBar } from "./sticky-buy-bar"
 import { Testimonials } from "./testimonials"
 import { TresPases } from "./tres-pases"
+import { WhatsappFlotante } from "./whatsapp-flotante"
 
 export function BookLanding({ book }: { book: Book }) {
   const whatsappUrl = buildWhatsappUrl(
     process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "",
     `Hola, tengo una pregunta sobre "${book.titulo}"`,
+  )
+
+  const whatsappFisicoUrl = buildWhatsappUrl(
+    process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "",
+    `Hola, quiero comprar el libro físico "${book.titulo}"`,
   )
 
   return (
@@ -28,7 +34,7 @@ export function BookLanding({ book }: { book: Book }) {
         <Mirada book={book} />
         <Cierre book={book} />
         <Testimonials book={book} />
-        <PurchasePanel book={book} whatsappUrl={whatsappUrl} />
+        <PurchasePanel book={book} whatsappUrl={whatsappUrl} whatsappFisicoUrl={whatsappFisicoUrl} />
         <Faq book={book} />
       </main>
       <footer className="border-t border-oro/30 bg-negro pb-24 pt-10 text-papel md:pb-10">
@@ -43,7 +49,8 @@ export function BookLanding({ book }: { book: Book }) {
           © {book.anioPublicacion} {book.autor}. Distribución digital: Ebooks de Jhei Trujillo.
         </p>
       </footer>
-      <StickyBuyBar precio={formatPrice(book.precioUsd, "USD")} />
+      <WhatsappFlotante url={whatsappUrl} />
+      <StickyBuyBar precio={formatPrice(book.precioCop, "COP")} />
     </>
   )
 }

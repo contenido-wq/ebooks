@@ -24,12 +24,18 @@ const siDiosJugaraFutbol: Book = {
   // El PDF NO está aquí ni en ningún enlace: vive en un bucket privado y se entrega con un ticket de un solo uso
   // a quien pagó (ver src/lib/acceso). El repositorio es público.
   anioPublicacion: 2026,
+  // Libro impreso: $70.000 COP (lo fijó el dueño). US$21 = 70.000 / 3.309,55 (TRM del 18-nov-2026) = 21,15, redondeado.
+  puntoFisico: { lugar: "Amor Furioso Café", ciudad: "Medellín", precioCop: 70000, precioUsd: 21 },
   testimonios: [],
   faq: [
     {
       pregunta: "¿Cómo leo el libro?",
       respuesta:
         "Al pagar descargas tu libro en PDF y lo lees donde quieras: celular, tableta o computador.",
+    },
+    {
+      pregunta: "¿Puedo comprar el libro físico?",
+      respuesta: "Sí. En Medellín lo consigues impreso en Amor Furioso Café.",
     },
     {
       pregunta: "¿Puedo descargar el PDF?",
@@ -153,6 +159,14 @@ const siDiosJugaraFutbol: Book = {
         ancho: 2400,
         alto: 1200,
         alt: "Un balón desgastado sobre el césped, junto a la línea de cal",
+      },
+    },
+    compra: {
+      imagen: {
+        src: "/imagenes/estadio-noche.webp",
+        ancho: 1672,
+        alto: 941,
+        alt: "Un estadio de noche bajo luces doradas, con el césped al frente",
       },
     },
     pie: { lema: "La vida también juega" },

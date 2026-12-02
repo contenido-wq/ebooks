@@ -74,6 +74,7 @@ export function makeBook(overrides: Partial<Book> = {}): Book {
         nota: "Libro digital · 45 relatos",
         imagen: imagen("balon"),
       },
+      compra: { imagen: imagen("estadio") },
       pie: { lema: "La vida también juega" },
     },
     ...overrides,

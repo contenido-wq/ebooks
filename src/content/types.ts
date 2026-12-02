@@ -63,6 +63,8 @@ export type LandingContent = {
     nota: string
     imagen: ImagenLanding
   }
+  /** Sección de compra: foto de fondo. */
+  compra: { imagen: ImagenLanding }
   pie: { lema: string }
 }
 
@@ -81,6 +83,8 @@ export type Book = {
   urlCompra: string
   /** Año de la edición impresa: es el año del copyright que se muestra en el pie de página. */
   anioPublicacion: number
+  /** Libro impreso: dónde se vende y a qué precio (en pesos; el dólar es su equivalente). Sin él no se muestra la tarjeta. */
+  puntoFisico?: { lugar: string; ciudad: string; precioCop: number; precioUsd: number }
   testimonios: Testimonial[]
   faq: FaqItem[]
   landing: LandingContent
